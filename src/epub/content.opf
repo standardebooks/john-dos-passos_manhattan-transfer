@@ -31,21 +31,21 @@
 		<dc:title id="title">Manhattan Transfer</dc:title>
 		<meta property="file-as" refines="#title">Manhattan Transfer</meta>
 		<dc:subject id="subject-1">New York (N.Y.)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Social problems--Fiction</dc:subject>
-		<dc:subject id="subject-4">Immigrants--Fiction</dc:subject>
-		<dc:subject id="subject-5">Rich people--Fiction</dc:subject>
-		<dc:subject id="subject-6">Manhattan (New York, N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008108377</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Social problems--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008111804</meta>
+		<dc:subject id="subject-4">Immigrants--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008104248</meta>
+		<dc:subject id="subject-5">Rich people--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008110355</meta>
+		<dc:subject id="subject-6">Manhattan (New York, N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107238</meta>
 		<meta property="schema:genre">Fiction</meta>
